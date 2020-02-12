@@ -1,7 +1,6 @@
 dasm \*SOUREPATH\*/\*SOURCE\*.dasm [flags]
 
 **flags**:
-
 * -debug    | print a lot of useless information
 
 * -nexec    | do not execute code
